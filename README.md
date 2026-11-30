@@ -40,11 +40,11 @@
 
 ## CyberLab simulator
 
-[Open the source](simulator/) · [Open the private live version](https://vishwas-cyber-simulator.karmapsych.chatgpt.site/)
+[Open the source](simulator/) · [Open the public live version](https://vishwas-cyber-simulator.karmapsych.chatgpt.site/)
 
 A separate, browser-only threat simulator in this repository. It covers Phishing, XSS, SQL Injection, Password Lab, Malware, Virus, Ransomware, Social Engineering, Weak Passwords, Data Leakage, and a Final Quiz. The original CyberPlayground tools remain at the repository root. The simulator runs with static HTML, CSS, and JavaScript, and its exercises use fictional data.
 
-To run it locally, open `simulator/index.html`. The live ChatGPT Site currently requires the owner's sign-in. This repository stores the source; the Site is deployed separately.
+To run it locally, open `simulator/index.html`. The live ChatGPT Site is public and requires no sign-in. This repository stores the source; the Site is deployed separately.
 
 ## 🧪 The labs
 
