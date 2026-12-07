@@ -38,6 +38,12 @@
 
 <p align="center"><a href="#-the-labs">Labs</a> · <a href="#-run-locally">Run locally</a> · <a href="#-safety-model">Safety model</a> · <a href="https://cyber-playground-nu.vercel.app/">Live demo</a> · <a href="#-roadmap">Roadmap</a></p>
 
+## 🎬 Project walkthrough on YouTube
+
+**[Watch the original CyberPlayground project Short](https://www.youtube.com/watch?v=R08b4WmejfY)** · [See all project videos and their original source links](https://vishwasaithalz.github.io/vishwasaithalz/youtube/)
+
+The Short introduces the real learning labs. For a reproducible experience, run the source locally or use the live demo below. No actual passwords or third-party targets are used.
+
 ## CyberLab simulator
 
 [Open the source](simulator/) · [Open the public live version](https://vishwas-cyber-simulator.karmapsych.chatgpt.site/)
