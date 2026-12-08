@@ -1,3 +1,51 @@
+<p align="center"><a href="https://cyber-playground-nu.vercel.app/"><img src="simulator/threat-map.svg" width="100%" alt="CyberPlayground fictional threat map"></a></p>
+
+<h1 align="center">CYBERPLAYGROUND // MISSION CONTROL</h1>
+<p align="center"><strong>THE NETWORK IS NEVER QUIET.</strong><br>Interactive defensive security simulation by Vishwas Aithal.</p>
+<p align="center"><a href="https://cyber-playground-nu.vercel.app/"><strong>▶ LAUNCH MISSION CONTROL</strong></a> · <a href="https://vishwas-cyber-simulator.karmapsych.chatgpt.site/">Original simulator</a> · <a href="foundations.html">Foundations</a> · <a href="tools/network.html">Network toolkit</a></p>
+<p align="center"><img src="https://github.com/vishwasaithalz/CyberPlayground/actions/workflows/tests.yml/badge.svg" alt="Tests"> <img src="https://img.shields.io/badge/THREAT_LABS-10-c3ff4a?style=flat-square" alt="10 threat labs"> <img src="https://img.shields.io/badge/SIMULATION-LOCAL-5debd5?style=flat-square" alt="Local simulation"></p>
+
+## Mission briefing
+
+Investigate fictional incidents, inspect evidence, use interactive analysis tools and choose a defensive response. Progress is saved in your browser.
+
+| Mission | Training focus |
+| --- | --- |
+| 01 / Phishing | Sender, message and destination analysis |
+| 02 / XSS | Untrusted input and browser security |
+| 03 / SQL injection | Input handling and database defense |
+| 04 / Password lab | Authentication fundamentals |
+| 05 / Malware | Suspicious host indicators |
+| 06 / Virus | Fictional infection investigation |
+| 07 / Ransomware | Incident containment and recovery |
+| 08 / Social engineering | Manipulation and verification |
+| 09 / Weak passwords | Password hygiene |
+| 10 / Data leakage | Information protection |
+| 11 / Final quiz | Knowledge review |
+
+## Additional workspaces
+
+- [Foundations](foundations.html): the original HTTP headers, password entropy and safe input-handling exercises, including the three-step learning path.
+- [Network toolkit](tools/network.html): public IP, ownership and speed diagnostics. Unlike the fictional missions, this optional workspace uses external providers for real network requests.
+- [Simulator source](simulator/): shared styles, scripts and threat-map artwork; the original standalone entry remains available.
+- [Original walkthrough](https://www.youtube.com/watch?v=R08b4WmejfY).
+
+## Run locally
+
+```powershell
+git clone https://github.com/vishwasaithalz/CyberPlayground.git
+cd CyberPlayground
+py -m http.server 8000
+```
+
+Open http://localhost:8000 to enter Mission Control. No framework or account is required. The simulator stylesheet loads Google Fonts when available, with local font fallbacks. Exercises run locally and use synthetic data; never enter real credentials or target third-party systems. 
+
+Run the existing foundation unit tests with `npm test` (Node.js 20+).
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md).
+
+<details><summary>Original project documentation and artwork</summary>
+
 <!-- VISHWAS.EXE UNIFIED THEME START -->
 <p align="center"><a href="https://cyber-playground-nu.vercel.app"><img src="https://raw.githubusercontent.com/vishwasaithalz/vishwasaithalz/main/assets/brand/vishwas-exe-cyberplayground.svg" width="100%" alt="VISHWAS.EXE uniform retro GitHub interface for CyberPlayground, created by Vishwas Aithal" /></a></p>
 <p align="center"><strong>VISHWAS.EXE / CyberPlayground</strong><br/>Browser-based security education<br/><sub>Designed and built by <strong>Vishwas Aithal</strong> · Same computer universe, its own personality</sub></p>
@@ -48,7 +96,7 @@ The Short introduces the real learning labs. For a reproducible experience, run 
 
 [Open the source](simulator/) · [Open the public live version](https://vishwas-cyber-simulator.karmapsych.chatgpt.site/)
 
-A separate, browser-only threat simulator in this repository. It covers Phishing, XSS, SQL Injection, Password Lab, Malware, Virus, Ransomware, Social Engineering, Weak Passwords, Data Leakage, and a Final Quiz. The original CyberPlayground tools remain at the repository root. The simulator runs with static HTML, CSS, and JavaScript, and its exercises use fictional data.
+A separate, browser-only threat simulator in this repository. It covers Phishing, XSS, SQL Injection, Password Lab, Malware, Virus, Ransomware, Social Engineering, Weak Passwords, Data Leakage, and a Final Quiz. The original CyberPlayground tools are preserved in foundations.html. The simulator runs with static HTML, CSS, and JavaScript, and its exercises use fictional data.
 
 To run it locally, open `simulator/index.html`. The live ChatGPT Site is public and requires no sign-in. This repository stores the source; the Site is deployed separately.
 
@@ -64,9 +112,9 @@ CyberPlayground is a small static site. Each exercise runs locally in your brows
 
 A three-checkpoint beginner learning path connects these labs in sequence. Completion is stored in browser local storage only and can be cleared by removing this site data.
 
-## 🌐 Live demo
+## 🌐 Previous homepage
 
-[Open CyberPlayground on Vercel](https://cyber-playground-nu.vercel.app/). This production deployment was built from this repository's `main` branch and verified READY on Vercel.
+The original interface is preserved at [foundations.html](foundations.html).
 
 ## ⚡ Run locally
 
@@ -80,7 +128,7 @@ py -m http.server 8000
 
 Open [http://localhost:8000](http://localhost:8000).
 
-You can also open `index.html` directly in a modern browser.
+The current root opens Mission Control.
 
 ## 🧰 Test
 
@@ -93,7 +141,7 @@ node --test
 ## 🔐 Safety model
 
 - No target scanning, exploitation, credential collection, or external requests.
-- No analytics, telemetry, external APIs, or third-party scripts.
+- No analytics or telemetry in the original exercises. The optional network toolkit uses external services.
 - All calculations and demonstrations run in the browser.
 - Do not paste real passwords, tokens, cookies, customer information, or confidential headers.
 
@@ -102,7 +150,7 @@ The exercises teach concepts. They do not certify that a website or application 
 ## 🗂️ Project structure
 
 ```text
-index.html          Main learning interface
+foundations.html    Original learning interface
 assets/styles.css   Visual system and responsive layout
 assets/app.js       Lab logic
 tests/app.test.js   Automated tests
@@ -152,3 +200,5 @@ Suggestions should include the learning objective, safe boundaries, and a reprod
 ![CyberPlayground original animated project signal](assets/karma-motion.gif)
 
 [Download this project's GIF](assets/karma-motion.gif) · [View the animated SVG](assets/karma-signal.svg)
+
+</details>
