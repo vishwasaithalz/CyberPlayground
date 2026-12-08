@@ -1,9 +1,13 @@
-<p align="center"><a href="https://cyber-playground-nu.vercel.app/"><img src="simulator/threat-map.svg" width="100%" alt="CyberPlayground fictional threat map"></a></p>
+<p align="center"><a href="https://vishwas-cyber-simulator.karmapsych.chatgpt.site/"><img src="simulator/threat-map.svg" width="100%" alt="CyberPlayground fictional threat map"></a></p>
 
 <h1 align="center">CYBERPLAYGROUND // MISSION CONTROL</h1>
 <p align="center"><strong>THE NETWORK IS NEVER QUIET.</strong><br>Interactive defensive security simulation by Vishwas Aithal.</p>
-<p align="center"><a href="https://cyber-playground-nu.vercel.app/"><strong>▶ LAUNCH MISSION CONTROL</strong></a> · <a href="https://vishwas-cyber-simulator.karmapsych.chatgpt.site/">Original simulator</a> · <a href="foundations.html">Foundations</a> · <a href="tools/network.html">Network toolkit</a></p>
+<p align="center"><a href="https://vishwas-cyber-simulator.karmapsych.chatgpt.site/"><strong>▶ LAUNCH MISSION CONTROL</strong></a> · <a href="foundations.html">Foundations</a> · <a href="tools/network.html">Network toolkit</a></p>
 <p align="center"><img src="https://github.com/vishwasaithalz/CyberPlayground/actions/workflows/tests.yml/badge.svg" alt="Tests"> <img src="https://img.shields.io/badge/THREAT_LABS-10-c3ff4a?style=flat-square" alt="10 threat labs"> <img src="https://img.shields.io/badge/SIMULATION-LOCAL-5debd5?style=flat-square" alt="Local simulation"></p>
+
+**Official website:** [https://vishwas-cyber-simulator.karmapsych.chatgpt.site/](https://vishwas-cyber-simulator.karmapsych.chatgpt.site/)
+
+The former Vercel deployment is not the official site. GitHub is the source and local-learning archive.
 
 ## Mission briefing
 
@@ -44,10 +48,10 @@ Run the existing foundation unit tests with `npm test` (Node.js 20+).
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md).
 
-<details><summary>Original project documentation and artwork</summary>
+<details><summary>Archived project documentation and artwork</summary>
 
 <!-- VISHWAS.EXE UNIFIED THEME START -->
-<p align="center"><a href="https://cyber-playground-nu.vercel.app"><img src="https://raw.githubusercontent.com/vishwasaithalz/vishwasaithalz/main/assets/brand/vishwas-exe-cyberplayground.svg" width="100%" alt="VISHWAS.EXE uniform retro GitHub interface for CyberPlayground, created by Vishwas Aithal" /></a></p>
+<p align="center"><a href="https://vishwas-cyber-simulator.karmapsych.chatgpt.site/"><img src="https://raw.githubusercontent.com/vishwasaithalz/vishwasaithalz/main/assets/brand/vishwas-exe-cyberplayground.svg" width="100%" alt="VISHWAS.EXE uniform retro GitHub interface for CyberPlayground, created by Vishwas Aithal" /></a></p>
 <p align="center"><strong>VISHWAS.EXE / CyberPlayground</strong><br/>Browser-based security education<br/><sub>Designed and built by <strong>Vishwas Aithal</strong> · Same computer universe, its own personality</sub></p>
 <p align="center">
   <a href="https://vishwasaithalz.github.io/vishwasaithalz/"><strong>💾 BOOT MANAGER</strong></a> &nbsp;·&nbsp;
@@ -61,7 +65,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md).
 <details>
 <summary><strong>🎞 Open legacy project visuals and original navigation</strong></summary>
 
-<p align="center"><a href="https://cyber-playground-nu.vercel.app"><img src="https://raw.githubusercontent.com/vishwasaithalz/vishwasaithalz/main/assets/tiles/cyberplayground.svg" width="68%" alt="Open 🎮 CyberPlayground project" /></a></p>
+<p align="center"><a href="https://vishwas-cyber-simulator.karmapsych.chatgpt.site/"><img src="https://raw.githubusercontent.com/vishwasaithalz/vishwasaithalz/main/assets/tiles/cyberplayground.svg" width="68%" alt="Open 🎮 CyberPlayground project" /></a></p>
 <p align="center"><strong>🎮 CyberPlayground</strong> · Safe interactive security learning</p>
 <p align="center">
 <a href="https://vishwasaithalz.github.io/vishwasaithalz/arcade/#snake"><img src="https://raw.githubusercontent.com/vishwasaithalz/vishwasaithalz/main/assets/nav/arcade.svg" width="46%" alt="Play the related security arcade" /></a>
@@ -84,7 +88,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md).
 
 <p align="center"><strong>A hands-on browser playground for understanding defensive web security concepts.</strong></p>
 
-<p align="center"><a href="#-the-labs">Labs</a> · <a href="#-run-locally">Run locally</a> · <a href="#-safety-model">Safety model</a> · <a href="https://cyber-playground-nu.vercel.app/">Live demo</a> · <a href="#-roadmap">Roadmap</a></p>
+<p align="center"><a href="#-the-labs">Labs</a> · <a href="#-run-locally">Run locally</a> · <a href="#-safety-model">Safety model</a> · <a href="https://vishwas-cyber-simulator.karmapsych.chatgpt.site/">Live demo</a> · <a href="#-roadmap">Roadmap</a></p>
 
 ## 🎬 Project walkthrough on YouTube
 
@@ -98,7 +102,7 @@ The Short introduces the real learning labs. For a reproducible experience, run 
 
 A separate, browser-only threat simulator in this repository. It covers Phishing, XSS, SQL Injection, Password Lab, Malware, Virus, Ransomware, Social Engineering, Weak Passwords, Data Leakage, and a Final Quiz. The original CyberPlayground tools are preserved in foundations.html. The simulator runs with static HTML, CSS, and JavaScript, and its exercises use fictional data.
 
-To run it locally, open `simulator/index.html`. The live ChatGPT Site is public and requires no sign-in. This repository stores the source; the Site is deployed separately.
+To run it locally, open `simulator/index.html`. The official public site is hosted on ChatGPT Sites. This repository contains a local runnable copy; it is not the canonical hosted experience.
 
 ## 🧪 The labs
 
@@ -163,7 +167,7 @@ tests/app.test.js   Automated tests
 - [ ] Add richer, standards-linked explanations for each finding.
 - [ ] Add more defensive browser-security exercises.
 - [ ] Improve accessibility and keyboard navigation.
-- [x] Deploy the GitHub `main` branch to the existing Vercel Cyber Playground project.
+- [x] Publish the official CyberPlayground experience on ChatGPT Sites.
 
 ## 🤝 Contributing
 
