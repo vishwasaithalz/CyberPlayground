@@ -94,7 +94,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md).
 
 **[Watch the original CyberPlayground project Short](https://www.youtube.com/watch?v=R08b4WmejfY)** · [See all project videos and their original source links](https://vishwasaithalz.github.io/vishwasaithalz/youtube/)
 
-The Short introduces the real learning labs. For a reproducible experience, run the source locally or use the live demo below. No actual passwords or third-party targets are used.
+The Short introduces the learning labs. Run the source locally or open the separately hosted CyberLab linked at the top of this README. No actual passwords or third-party targets are used.
 
 ## CyberLab simulator
 
@@ -144,7 +144,7 @@ node --test
 
 ## 🔐 Safety model
 
-- No target scanning, exploitation, credential collection, or external requests.
+- The original foundation exercises do not scan targets, exploit systems, collect credentials, or make external requests. The optional network toolkit can contact external providers, as described above.
 - No analytics or telemetry in the original exercises. The optional network toolkit uses external services.
 - All calculations and demonstrations run in the browser.
 - Do not paste real passwords, tokens, cookies, customer information, or confidential headers.
