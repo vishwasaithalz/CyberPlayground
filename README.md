@@ -2,10 +2,10 @@
 
 <h1 align="center">CYBERPLAYGROUND // MISSION CONTROL</h1>
 <p align="center"><strong>THE NETWORK IS NEVER QUIET.</strong><br>Interactive defensive security simulation by Vishwas Aithal.</p>
-<p align="center"><a href="#run-locally"><strong>▶ RUN MISSION CONTROL LOCALLY</strong></a> · <a href="foundations.html">Foundations</a> · <a href="tools/network.html">Network toolkit</a></p>
+<p align="center"><a href="https://vishwas-cyber-simulator.karmapsych.chatgpt.site/"><strong>▶ PLAY THE LIVE CYBERLAB</strong></a> · <a href="#run-locally"><strong>RUN LOCALLY</strong></a> · <a href="foundations.html">Foundations</a> · <a href="tools/network.html">Network toolkit</a></p>
 <p align="center"><img src="https://github.com/vishwasaithalz/CyberPlayground/actions/workflows/tests.yml/badge.svg" alt="Tests"> <img src="https://img.shields.io/badge/THREAT_LABS-10-c3ff4a?style=flat-square" alt="10 threat labs"> <img src="https://img.shields.io/badge/SIMULATION-LOCAL-5debd5?style=flat-square" alt="Local simulation"></p>
 
-**Run Mission Control:** Follow the local launch instructions below.
+**[Launch the live CyberLab](https://vishwas-cyber-simulator.karmapsych.chatgpt.site/)** for fictional phishing and defensive-security exercises. The hosted Site is deployed separately from this repository; the local copy may differ.
 
 GitHub contains the source and local-learning archive.
 
