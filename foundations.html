@@ -8,7 +8,7 @@
   <title>CyberPlayground | Foundations Lab</title>
   <link rel="stylesheet" href="assets/styles.css">
   <script type="module" src="assets/app.js"></script>
-</head>
+<link rel="stylesheet" href="assets/quiz.css"></head>
 <body>
   <header class="topbar">
     <div class="topbar-inner">
@@ -55,7 +55,8 @@ x-content-type-options: nosniff
 referrer-policy: strict-origin-when-cross-origin</textarea>
         <button id="headers-run" type="button">Analyze headers <span>↗</span></button>
         <div id="headers-output" class="output" aria-live="polite"><p class="muted">Run the analysis to see findings.</p></div>
-      </article>
+      <section data-quiz-lab="headers"></section>
+</article>
 
       <article class="lab-card" role="tabpanel" id="panel-entropy" aria-labelledby="tab-entropy" tabindex="0" hidden>
         <div class="card-top"><span class="number">02</span><span class="tag">AUTHENTICATION</span></div>
@@ -67,7 +68,8 @@ referrer-policy: strict-origin-when-cross-origin</textarea>
         <div class="metric-row"><span>Estimated entropy</span><strong id="entropy-value">0 bits</strong></div>
         <div id="entropy-guidance" class="output" aria-live="polite"><p class="muted">Enter a synthetic example to explore the estimate.</p></div>
         <p class="fineprint">Educational estimate only. Real password strength also depends on uniqueness, breaches, reuse, and password-manager practices.</p>
-      </article>
+      <section data-quiz-lab="entropy"></section>
+</article>
 
       <article class="lab-card" role="tabpanel" id="panel-input" aria-labelledby="tab-input" tabindex="0" hidden>
         <div class="card-top"><span class="number">03</span><span class="tag">SECURE CODING</span></div>
@@ -80,7 +82,8 @@ referrer-policy: strict-origin-when-cross-origin</textarea>
           <div><span class="mini-label">SAFE TEXT OUTPUT</span><pre id="safe-output" class="safe-preview">Your text appears here as text.</pre></div>
           <div><span class="mini-label">WHY UNSAFE HTML IS RISKY</span><p class="risk-note">Inserting untrusted strings as HTML can create executable markup. Prefer textContent or context-aware output encoding.</p></div>
         </div>
-      </article>
+      <section data-quiz-lab="input"></section>
+</article>
       </div></div>
     </section>
 
@@ -92,5 +95,5 @@ referrer-policy: strict-origin-when-cross-origin</textarea>
     </section>
   </main>
   <footer><span>© 2026 CyberPlayground · A practical security learning environment</span><a href="https://github.com/vishwasaithalz/CyberPlayground" target="_blank" rel="noopener noreferrer">Source on GitHub ↗</a></footer>
-</body>
+<script type="module" src="assets/quiz.mjs"></script></body>
 </html>

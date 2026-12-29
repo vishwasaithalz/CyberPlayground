@@ -189,3 +189,7 @@ Suggestions should include the learning objective, safe boundaries, and a reprod
 <!-- KARMA VISUAL IDENTITY: END -->
 
 </details>
+
+## Lab checkpoints
+
+Every foundations module, the network lab, Safe DOM exercise and each of the ten CyberLab threat topics now has a three-question checkpoint with scoring, explanations and retry. Scores stay in this browser and remain usable when storage is blocked. The existing final quiz is preserved. Run `npm test`, `npm run lint` and `npm run audit`.
